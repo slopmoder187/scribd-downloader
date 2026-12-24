@@ -9,4 +9,6 @@ Run the CLI with `nix run . -- https://www.scribd.com/document/123/Title --forma
 flake). `python -m pytest -q` covers the script; the Chrome extension tests run with
 `node --test extension/tests/*.test.mjs`.
 
-CI runs on https://hydra.kyouma.net (jobset `scribd-downloader/main`), when the fork is registered.
+CI runs on https://hydra.kyouma.net (jobset `scribd-downloader/main` on the `origin`
+`https://woof.rip/slopwife/scribd-downloader.git`). Publishes: `origin` (woof.rip, main repo), `upstream`
+(`themrsami/scribd-downloader`), GitHub fork `slopmoder187/scribd-downloader` (remote `github`).
